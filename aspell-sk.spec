@@ -11,10 +11,10 @@
 Summary:	Slovak files for aspell
 Name:		aspell-%{languagecode}
 Version:	2.02.0
-Release:	2
+Release:	3
 Group:		System/Internationalization
 License:	GPLv2
-Url:		https://aspell.net/
+Url:		https://ftp.gnu.org/gnu/aspell/dict/
 Source0:	ftp://ftp.gnu.org/gnu/aspell/dict/%{languagecode}/aspell6-%{languagecode}-%{src_ver}.tar.bz2
 
 BuildRequires:	autoconf
